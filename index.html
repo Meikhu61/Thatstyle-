@@ -1,0 +1,1989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>thatstyle. | In your Style — Curated Thrift &amp; Streetwear</title>
+  <meta name="description" content="thatstyle. (@thatstyle._) — In your Style. Curated 1-of-1 thrift outerwear, puffer jackets, accessories, and streetwear bundles. Open daily 10 AM – 8 PM." />
+  <link id="favicon" rel="icon" type="image/svg+xml" href="" />
+
+  <!-- Tall Condensed Display Font (Antonio) + Clean Sans-Serif (Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-white: #ffffff;
+      --bg-offwhite: #f7f5ef;
+      --bg-stone: #eeebe2;
+      --ink-black: #121212;
+      --ink-charcoal: #262626;
+      --ink-muted: #66635c;
+      --mustard: #f7c948;
+      --mustard-hover: #eab930;
+      --mustard-soft: rgba(247, 201, 72, 0.22);
+      --border: #e4e0d5;
+      --border-dark: #1f1f1f;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --shadow-soft: 0 14px 36px rgba(18, 18, 18, 0.08);
+      --ease: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+      background-color: var(--bg-white);
+      color: var(--ink-black);
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .condensed {
+      font-family: "Antonio", Impact, sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    /* Top Mini Strip */
+    .top-ticker {
+      background: var(--ink-black);
+      color: var(--bg-white);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 8px 14px;
+    }
+
+    .top-ticker span {
+      color: var(--mustard);
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 68px;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1.5px solid var(--border);
+      background: var(--bg-white);
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    .brand-badge img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .brand-wordmark {
+      font-family: "Antonio", Impact, sans-serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--ink-black);
+    }
+
+    .brand-wordmark .dot {
+      color: var(--mustard-hover);
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-charcoal);
+    }
+
+    .nav-links a {
+      padding: 6px 2px;
+      position: relative;
+      transition: color var(--ease);
+    }
+
+    .nav-links a:hover {
+      color: var(--ink-black);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2.5px;
+      background: var(--mustard);
+      transform: scaleX(0);
+      transition: transform var(--ease);
+    }
+
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .nav-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      position: relative;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-offwhite);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background var(--ease), border-color var(--ease);
+    }
+
+    .icon-btn:hover {
+      background: var(--mustard-soft);
+      border-color: var(--mustard);
+    }
+
+    .bag-count {
+      position: absolute;
+      top: -3px;
+      right: -3px;
+      min-width: 20px;
+      height: 20px;
+      padding: 0 5px;
+      border-radius: 999px;
+      background: var(--mustard);
+      color: var(--ink-black);
+      font-size: 0.72rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--bg-white);
+    }
+
+    .menu-toggle {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-offwhite);
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4.5px;
+    }
+
+    .menu-toggle span {
+      width: 18px;
+      height: 2px;
+      background: var(--ink-black);
+      border-radius: 2px;
+      transition: transform var(--ease), opacity var(--ease);
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(1) {
+      transform: translateY(6.5px) rotate(45deg);
+    }
+    .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+      opacity: 0;
+    }
+    .menu-toggle[aria-expanded="true"] span:nth-child(3) {
+      transform: translateY(-6.5px) rotate(-45deg);
+    }
+
+    /* Collapsible Search Drawer Bar */
+    .search-drawer {
+      display: none;
+      padding: 12px 0;
+      background: var(--bg-offwhite);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .search-drawer.open {
+      display: block;
+    }
+
+    .search-input-wrap {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .search-input-wrap input {
+      flex: 1;
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-white);
+      font-size: 0.92rem;
+      outline: none;
+    }
+
+    .search-input-wrap input:focus {
+      border-color: var(--ink-black);
+    }
+
+    /* Mobile Drawer */
+    .mobile-nav {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      padding: 12px 18px 18px;
+      background: var(--bg-white);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-nav.open {
+      display: flex;
+    }
+
+    .mobile-nav a {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      color: var(--ink-charcoal);
+    }
+
+    .mobile-nav a:hover {
+      background: var(--bg-offwhite);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 22px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 800;
+      white-space: nowrap;
+      transition: transform var(--ease), background var(--ease), border-color var(--ease), box-shadow var(--ease);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-yellow {
+      background: var(--mustard);
+      color: var(--ink-black);
+      box-shadow: 0 10px 24px rgba(247, 201, 72, 0.35);
+    }
+
+    .btn-yellow:hover {
+      background: var(--mustard-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-black {
+      background: var(--ink-black);
+      color: var(--bg-white);
+    }
+
+    .btn-black:hover {
+      background: #2b2b2b;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      border: 1.5px solid var(--ink-black);
+      background: transparent;
+      color: var(--ink-black);
+    }
+
+    .btn-outline:hover {
+      background: var(--ink-black);
+      color: var(--bg-white);
+    }
+
+    .btn-sm {
+      min-height: 40px;
+      padding: 0 15px;
+      font-size: 0.82rem;
+    }
+
+    /* 1. Hero Section */
+    .hero {
+      background: var(--bg-offwhite);
+      border-bottom: 1px solid var(--border);
+      padding: clamp(32px, 5vw, 60px) 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .dot-mustard {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--mustard);
+      border: 1.5px solid var(--ink-black);
+    }
+
+    .hero-title {
+      font-family: "Antonio", Impact, sans-serif;
+      font-size: clamp(3.3rem, 11vw, 5.8rem);
+      font-weight: 700;
+      line-height: 0.92;
+      color: var(--ink-black);
+      margin-bottom: 14px;
+    }
+
+    .hero-title .gold {
+      color: var(--mustard-hover);
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.05rem, 2.5vw, 1.25rem);
+      font-weight: 700;
+      color: var(--ink-black);
+      margin-bottom: 10px;
+    }
+
+    .hero-copy {
+      font-size: 0.96rem;
+      color: var(--ink-muted);
+      max-width: 520px;
+      margin-bottom: 24px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .hero-proof {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink-charcoal);
+    }
+
+    /* Featured Hero Visual Grid */
+    .hero-visual-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .hv-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hv-card.tall {
+      grid-row: span 2;
+    }
+
+    .hv-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      min-height: 150px;
+    }
+
+    .hv-label {
+      position: absolute;
+      left: 10px;
+      bottom: 10px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(18, 18, 18, 0.88);
+      color: var(--bg-white);
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    .hv-label.gold {
+      background: var(--mustard);
+      color: var(--ink-black);
+    }
+
+    /* Sections */
+    .section {
+      padding: clamp(40px, 5vw, 64px) 0;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .eyebrow-bar {
+      display: inline-block;
+      background: var(--mustard);
+      color: var(--ink-black);
+      padding: 3px 9px;
+      border-radius: 4px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-family: "Antonio", Impact, sans-serif;
+      font-size: clamp(1.9rem, 5vw, 2.75rem);
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    /* 2. Category Tabs & Inventory Grid */
+    .filter-tabs {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 24px;
+      scrollbar-width: none;
+    }
+
+    .filter-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-pill {
+      flex-shrink: 0;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-offwhite);
+      color: var(--ink-charcoal);
+      font-size: 0.86rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all var(--ease);
+    }
+
+    .tab-pill:hover {
+      border-color: var(--ink-black);
+    }
+
+    .tab-pill.active {
+      background: var(--ink-black);
+      color: var(--bg-white);
+      border-color: var(--ink-black);
+    }
+
+    .tab-count {
+      font-size: 0.72rem;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(18, 18, 18, 0.08);
+    }
+
+    .tab-pill.active .tab-count {
+      background: var(--mustard);
+      color: var(--ink-black);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .product-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--ease), box-shadow var(--ease), border-color var(--ease);
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--ink-black);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .product-card.is-sold .product-media img {
+      filter: grayscale(40%) opacity(0.75);
+    }
+
+    .product-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: var(--bg-offwhite);
+      overflow: hidden;
+    }
+
+    .product-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .product-card:hover .product-media img {
+      transform: scale(1.04);
+    }
+
+    .card-badges {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      pointer-events: none;
+    }
+
+    .cond-badge {
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--mustard);
+      color: var(--ink-black);
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .cat-badge {
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--border);
+      color: var(--ink-black);
+      font-size: 0.69rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    /* Sold Out Overlay Badge Style */
+    .sold-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(18, 18, 18, 0.48);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .sold-stamp {
+      padding: 9px 22px;
+      background: var(--ink-black);
+      color: var(--mustard);
+      border: 2px solid var(--mustard);
+      border-radius: 999px;
+      font-family: "Antonio", Impact, sans-serif;
+      font-size: 1.25rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transform: rotate(-6deg);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .product-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 8px;
+    }
+
+    .product-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    .size-box {
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--bg-offwhite);
+      border: 1px solid var(--border);
+      color: var(--ink-black);
+    }
+
+    .product-name {
+      font-family: "Antonio", Impact, sans-serif;
+      font-size: 1.32rem;
+      line-height: 1.15;
+      text-transform: uppercase;
+    }
+
+    .product-note {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    .product-price-bar {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .price-tag {
+      font-family: "Antonio", Impact, sans-serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--ink-black);
+    }
+
+    .product-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    /* 3. Shop Policies Banner */
+    .policy-strip {
+      background: var(--ink-black);
+      color: var(--bg-white);
+      padding: 26px 0;
+    }
+
+    .policy-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .policy-pill {
+      background: #1c1c1c;
+      border: 1px solid #2e2e2e;
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .policy-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--mustard);
+      color: var(--ink-black);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+      font-weight: 800;
+    }
+
+    .policy-pill h3 {
+      font-family: "Antonio", Impact, sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--mustard);
+    }
+
+    .policy-pill p {
+      font-size: 0.85rem;
+      color: #d4d2cc;
+    }
+
+    /* 4. Customer Reviews & Social Proof */
+    .reviews-section {
+      background: var(--bg-offwhite);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .review-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .review-stars {
+      color: var(--mustard-hover);
+      font-size: 0.92rem;
+      letter-spacing: 0.08em;
+    }
+
+    .review-quote {
+      font-size: 0.92rem;
+      color: var(--ink-charcoal);
+    }
+
+    .review-author {
+      margin-top: auto;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    .ig-preview-box {
+      background: var(--bg-white);
+      border: 1.5px solid var(--ink-black);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .ig-profile-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .ig-avatar {
+      width: 66px;
+      height: 66px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid var(--mustard);
+      flex-shrink: 0;
+    }
+
+    .ig-mini-feed {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .ig-tile {
+      aspect-ratio: 1 / 1;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-offwhite);
+    }
+
+    .ig-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* 5. Visit the Store & Location */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .visit-card {
+      background: var(--bg-offwhite);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: clamp(22px, 4vw, 32px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .about-card {
+      background: var(--ink-black);
+      color: var(--bg-white);
+      border-radius: var(--radius-lg);
+      padding: clamp(22px, 4vw, 32px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .hours-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 14px 16px;
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+
+    /* 6. Footer */
+    .site-footer {
+      background: var(--ink-black);
+      color: var(--bg-white);
+      padding: 42px 0 26px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 26px;
+      margin-bottom: 26px;
+    }
+
+    .footer-heading {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--mustard);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 8px;
+      font-size: 0.89rem;
+      color: #d4d2cc;
+    }
+
+    .footer-links a:hover {
+      color: var(--mustard);
+    }
+
+    .footer-bottom {
+      padding-top: 18px;
+      border-top: 1px solid #2b2b2b;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.79rem;
+      color: #9e9b94;
+    }
+
+    /* Slide-over Bag Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(18, 18, 18, 0.55);
+      backdrop-filter: blur(4px);
+      display: none;
+      justify-content: flex-end;
+    }
+
+    .drawer-backdrop.open {
+      display: flex;
+    }
+
+    .bag-drawer {
+      width: 100%;
+      max-width: 410px;
+      height: 100%;
+      background: var(--bg-white);
+      display: flex;
+      flex-direction: column;
+      box-shadow: -12px 0 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .bag-head {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .bag-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .bag-item {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      padding: 10px;
+      background: var(--bg-offwhite);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+
+    .bag-item img {
+      width: 60px;
+      height: 74px;
+      object-fit: cover;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
+    .bag-foot {
+      padding: 18px 20px;
+      border-top: 1px solid var(--border);
+      background: var(--bg-offwhite);
+      display: grid;
+      gap: 10px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(18px);
+      background: var(--ink-black);
+      color: var(--mustard);
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 999px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 150;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 600px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .policy-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (min-width: 920px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .menu-toggle,
+      .mobile-nav {
+        display: none !important;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 44px;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .reviews-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .ig-preview-box {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .visit-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.4fr 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Store Strip -->
+  <div class="top-ticker">
+    OPEN DAILY: <span>10 AM – 8 PM</span> • NO REFUNDS 🚫 / EXCHANGE ONLY • @thatstyle._
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-link">
+        <div class="brand-badge">
+          <img class="ts-logo-img" alt="thatstyle. Logo" />
+        </div>
+        <div class="brand-wordmark">
+          thatstyle<span class="dot">.</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home">Home</a>
+        <a href="#drops" onclick="selectCategory('All')">New Drops</a>
+        <a href="#drops" onclick="selectCategory('Accessories')">Accessories</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit Store</a>
+      </nav>
+
+      <div class="nav-tools">
+        <button type="button" class="icon-btn" id="searchToggleBtn" aria-label="Toggle search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="bagOpenBtn" aria-label="Open shopping bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar Drawer -->
+    <div class="search-drawer" id="searchDrawer">
+      <div class="container search-input-wrap">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search puffer, jacket, cap, bundle, size..."
+          aria-label="Search inventory"
+        />
+        <button type="button" class="btn btn-black btn-sm" id="searchCloseBtn">Done</button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+      <a href="#home">Home</a>
+      <a href="#drops" onclick="selectCategory('All')">New Drops</a>
+      <a href="#drops" onclick="selectCategory('Accessories')">Accessories</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit Store</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-kicker">
+            <span class="dot-mustard"></span>
+            4.3K+ Community • 1 of 1 Thrift Drops
+          </div>
+
+          <h1 class="hero-title">
+            thatstyle<span class="gold">.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            In your Style — Curated Thrift &amp; Streetwear.
+          </p>
+
+          <p class="hero-copy">
+            Handpicked outerwear, heavyweight puffers, winter shells, caps, and ready-to-wear bundles curated for effortless everyday street fits.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#drops" class="btn btn-yellow">
+              Shop New Drops ↓
+            </a>
+            <a href="#visit" class="btn btn-outline">
+              Visit Our Store
+            </a>
+          </div>
+
+          <div class="hero-proof">
+            <span>✓ 1-of-1 Verified Pieces</span>
+            <span>✓ Open Daily 10 AM – 8 PM</span>
+            <span>✓ Exchange Only Policy</span>
+          </div>
+        </div>
+
+        <!-- Featured Visual Grid -->
+        <div class="hero-visual-grid">
+          <div class="hv-card tall">
+            <img id="heroImg1" alt="Featured Puffer Jacket" />
+            <span class="hv-label gold">Winter Puffers</span>
+          </div>
+          <div class="hv-card">
+            <img id="heroImg2" alt="Featured Winter Shell" />
+            <span class="hv-label">Winter Shells</span>
+          </div>
+          <div class="hv-card">
+            <img id="heroImg3" alt="Curated Thrift Bundle" />
+            <span class="hv-label">Curated Bundles</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. New Drops / Featured Inventory -->
+    <section id="drops" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-bar">Fresh Rack</span>
+            <h2 class="section-title">New Drops &amp; Featured Inventory</h2>
+          </div>
+          <span id="dropSummary" style="font-size: 0.85rem; color: var(--ink-muted); font-weight: 700;">
+            Showing 6 pieces
+          </span>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Inventory categories">
+          <button type="button" class="tab-pill active" data-cat="All" aria-pressed="true">
+            All <span class="tab-count" id="cnt-All">0</span>
+          </button>
+          <button type="button" class="tab-pill" data-cat="Jackets & Puffers" aria-pressed="false">
+            Jackets &amp; Puffers <span class="tab-count" id="cnt-Jackets & Puffers">0</span>
+          </button>
+          <button type="button" class="tab-pill" data-cat="Accessories" aria-pressed="false">
+            Accessories <span class="tab-count" id="cnt-Accessories">0</span>
+          </button>
+          <button type="button" class="tab-pill" data-cat="Fresh Bundles" aria-pressed="false">
+            Fresh Bundles <span class="tab-count" id="cnt-Fresh Bundles">0</span>
+          </button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3. Shop Policies Banner -->
+    <section class="policy-strip" aria-label="Shop Policies">
+      <div class="container policy-grid">
+        <div class="policy-pill">
+          <div class="policy-icon">🚫</div>
+          <div>
+            <h3>No Refunds / Exchange Only</h3>
+            <p>All thrift sales are final. Size or piece exchanges accepted as per store policy.</p>
+          </div>
+        </div>
+
+        <div class="policy-pill">
+          <div class="policy-icon">🕙</div>
+          <div>
+            <h3>Daily Hours: 10 AM – 8 PM</h3>
+            <p>Walk in any day of the week or message us during store hours for quick replies.</p>
+          </div>
+        </div>
+
+        <div class="policy-pill">
+          <div class="policy-icon">★</div>
+          <div>
+            <h3>1-of-1 Authentic Thrift</h3>
+            <p>Every piece is handpicked, quality-checked, and strictly one-of-a-kind.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Customer Reviews & Social Proof -->
+    <section id="reviews" class="section reviews-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-bar">Real Street Fits</span>
+            <h2 class="section-title">Customer Reviews &amp; IG Feed</h2>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">
+              "Picked up a heavyweight black puffer from the weekend drop—9/10 condition looked brand new and kept me warm all winter."
+            </p>
+            <div class="review-author">— Rohan D. • Verified Drop Buyer</div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">
+              "The Fresh Bundle deal saved me so much time. Oversized hoodie + cap came super clean and styled effortlessly."
+            </p>
+            <div class="review-author">— Ananya S. • Repeat Customer</div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">
+              "Best curated racks in town. Honest condition tags, fair prices, and fast DM replies from the team."
+            </p>
+            <div class="review-author">— Kabir M. • @thatstyle._ Follower</div>
+          </article>
+        </div>
+
+        <!-- Instagram Preview -->
+        <div class="ig-preview-box">
+          <div>
+            <div class="ig-profile-row" style="margin-bottom: 14px;">
+              <div class="ig-avatar">
+                <img class="ts-logo-img" alt="@thatstyle._ Avatar" />
+              </div>
+              <div>
+                <div style="font-weight: 800; font-size: 1.05rem;">@thatstyle._</div>
+                <div style="font-size: 0.84rem; font-weight: 700; color: var(--ink-muted);">
+                  4.3K+ Followers • 350+ Posts
+                </div>
+              </div>
+            </div>
+            <p style="font-size: 0.92rem; color: var(--ink-charcoal); margin-bottom: 16px;">
+              Daily thrift drop reels, outfit inspo, and instant Story claims. Follow us on Instagram so you never miss a 1-of-1 piece.
+            </p>
+            <a
+              href="https://instagram.com/thatstyle._"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-yellow btn-sm"
+            >
+              Follow @thatstyle._ on Instagram ↗
+            </a>
+          </div>
+
+          <div class="ig-mini-feed" id="igMiniFeed"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Visit the Store & Location -->
+    <section id="visit" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-bar">Drop By Or Message</span>
+            <h2 class="section-title">Visit the Store &amp; Location</h2>
+          </div>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-card">
+            <div>
+              <h3 class="condensed" style="font-size: 1.75rem; margin-bottom: 8px;">
+                DROP IN &amp; BROWSE THE RACKS
+              </h3>
+              <p style="font-size: 0.93rem; color: var(--ink-muted); margin-bottom: 16px;">
+                Try on 1-of-1 outerwear, check fabric weights in person, and build your own streetwear fit every day of the week.
+              </p>
+
+              <div class="hours-row" style="margin-bottom: 12px;">
+                <div>
+                  <div style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-muted); font-weight: 800;">
+                    Store Hours
+                  </div>
+                  <div style="font-weight: 800; font-size: 1rem;">10:00 AM – 8:00 PM Daily</div>
+                </div>
+                <span class="cond-badge">Open All 7 Days</span>
+              </div>
+
+              <div class="hours-row">
+                <div>
+                  <div style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-muted); font-weight: 800;">
+                    Store Policy
+                  </div>
+                  <div style="font-weight: 700; font-size: 0.92rem;">No Refunds 🚫 / Exchange Only</div>
+                </div>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <a
+                href="https://maps.app.goo.gl/SWAiAEMPCNKCY9qQ8"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-yellow"
+              >
+                Get Google Maps Directions ↗
+              </a>
+              <a
+                href="https://api.whatsapp.com/send?text=Hi%20thatstyle.!%20I%20would%20like%20to%20inquire%20about%20your%20latest%20drop."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-black"
+              >
+                WhatsApp / Contact Inquiry
+              </a>
+            </div>
+          </div>
+
+          <div class="about-card">
+            <div>
+              <span class="eyebrow-bar">About the Store</span>
+              <h3 class="condensed" style="font-size: 1.85rem; margin-bottom: 10px; color: var(--bg-white);">
+                CURATED BY <span style="color: var(--mustard);">@_satyajit.g_</span>
+              </h3>
+              <p style="font-size: 0.93rem; color: #d4d2cc; margin-bottom: 14px;">
+                Founded and curated by owner <strong>@_satyajit.g_</strong>, <strong>thatstyle.</strong> brings raw, handpicked vintage outerwear, streetwear essentials, and affordable style bundles together under one roof—built around one promise: <em>In your Style</em>.
+              </p>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <a
+                href="https://instagram.com/_satyajit.g_"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-yellow btn-sm"
+              >
+                Owner: @_satyajit.g_ ↗
+              </a>
+              <a
+                href="https://instagram.com/thatstyle._"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm"
+                style="border: 1px solid #444; color: #fff;"
+              >
+                Store IG: @thatstyle._
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-link" style="margin-bottom: 12px;">
+            <div class="brand-badge" style="border-color: #333;">
+              <img class="ts-logo-img" alt="thatstyle. Logo" />
+            </div>
+            <div>
+              <div class="brand-wordmark" style="color: #fff;">
+                thatstyle<span class="dot">.</span>
+              </div>
+              <div style="font-size: 0.76rem; color: #b8b5ad;">In your Style</div>
+            </div>
+          </div>
+          <p style="font-size: 0.87rem; color: #b8b5ad; max-width: 360px;">
+            Curated 1-of-1 thrift &amp; streetwear store. Open daily 10:00 AM – 8:00 PM. No Refunds 🚫 / Exchange Only.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Quick Links</div>
+          <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#drops" onclick="selectCategory('All')">New Drops</a>
+            <a href="#drops" onclick="selectCategory('Accessories')">Accessories</a>
+            <a href="#reviews">Customer Reviews</a>
+            <a href="#visit">Visit Store</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-heading">Connect &amp; Timings</div>
+          <div class="footer-links">
+            <a href="https://instagram.com/thatstyle._" target="_blank" rel="noopener noreferrer">
+              Instagram: @thatstyle._
+            </a>
+            <a href="https://instagram.com/_satyajit.g_" target="_blank" rel="noopener noreferrer">
+              Owner: @_satyajit.g_
+            </a>
+            <a href="https://maps.app.goo.gl/SWAiAEMPCNKCY9qQ8" target="_blank" rel="noopener noreferrer">
+              Google Maps Directions ↗
+            </a>
+            <span style="color: var(--mustard); font-weight: 700;">Hours: 10 AM – 8 PM Daily</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> thatstyle. — In your Style.</span>
+        <span>Policy: No Refunds 🚫 / Exchange Only</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart / Bag Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="bagBackdrop" role="dialog" aria-modal="true" aria-labelledby="bagTitle">
+    <div class="bag-drawer">
+      <div class="bag-head">
+        <h2 id="bagTitle" class="condensed" style="font-size: 1.5rem;">YOUR THRIFT BAG</h2>
+        <button type="button" id="bagCloseBtn" class="icon-btn" aria-label="Close bag">✕</button>
+      </div>
+      <div class="bag-body" id="bagBody"></div>
+      <div class="bag-foot" id="bagFoot"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Added to bag!</div>
+
+  <script>
+    /* =========================================================================
+       EMBEDDED CIRCULAR LOGO SVG (Matches uploaded "thatstyle. In your Style")
+       ========================================================================= */
+    const LOGO_SVG = `
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+        <circle cx="200" cy="200" r="198" fill="#FFFFFF" stroke="#E5E1D6" stroke-width="4"/>
+        <text
+          x="200"
+          y="224"
+          text-anchor="middle"
+          font-family="Antonio, Oswald, Impact, sans-serif"
+          font-weight="700"
+          font-size="88"
+          letter-spacing="-2.5"
+          fill="#F7C948"
+        >thatstyle.</text>
+        <text x="224" y="248" text-anchor="end" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-weight="500" font-size="18.5" fill="#181818">In your</text>
+        <text x="256" y="248" text-anchor="start" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-weight="500" font-size="18.5" fill="#181818">Style</text>
+      </svg>
+    `;
+    const LOGO_URI = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(LOGO_SVG);
+    document.getElementById("favicon").href = LOGO_URI;
+    document.querySelectorAll(".ts-logo-img").forEach((img) => {
+      img.src = LOGO_URI;
+    });
+
+    /* =========================================================================
+       EDITORIAL THRIFT PRODUCT ILLUSTRATIONS (White / Off-white theme)
+       ========================================================================= */
+    function makePieceArt(kind, main, accent, tag) {
+      const shapes = {
+        puffer: `
+          <path d="M150,108 L250,108 L244,138 L156,138 Z" fill="${accent}"/>
+          <path d="M112,130 L156,118 L244,118 L288,130 L344,240 L294,264 L266,204 L266,374 L134,374 L134,204 L106,264 L56,240 Z" fill="${main}" stroke="#121212" stroke-width="3"/>
+          <line x1="134" y1="185" x2="266" y2="185" stroke="rgba(0,0,0,0.22)" stroke-width="3"/>
+          <line x1="134" y1="245" x2="266" y2="245" stroke="rgba(0,0,0,0.22)" stroke-width="3"/>
+          <line x1="134" y1="305" x2="266" y2="305" stroke="rgba(0,0,0,0.22)" stroke-width="3"/>
+          <line x1="200" y1="112" x2="200" y2="374" stroke="${accent}" stroke-width="4"/>
+        `,
+        shell: `
+          <path d="M132,126 Q200,82 268,126 L252,162 L148,162 Z" fill="${main}" stroke="#121212" stroke-width="3"/>
+          <path d="M116,138 L156,124 L244,124 L284,138 L338,236 L292,260 L266,204 L266,372 L134,372 L134,204 L108,260 L62,236 Z" fill="${main}" stroke="#121212" stroke-width="3"/>
+          <rect x="134" y="196" width="132" height="44" fill="${accent}"/>
+          <line x1="200" y1="126" x2="200" y2="372" stroke="#121212" stroke-width="3.5"/>
+        `,
+        cap: `
+          <path d="M116,250 C116,160 284,160 284,250 Z" fill="${main}" stroke="#121212" stroke-width="3"/>
+          <path d="M98,250 Q200,228 324,268 Q242,290 116,266 Z" fill="${accent}" stroke="#121212" stroke-width="3"/>
+          <text x="200" y="216" text-anchor="middle" font-family="Antonio, sans-serif" font-weight="700" font-size="22" fill="${accent}">ts.</text>
+        `,
+        bundle: `
+          <rect x="92" y="128" width="150" height="196" rx="14" fill="${main}" stroke="#121212" stroke-width="3"/>
+          <rect x="158" y="170" width="150" height="196" rx="14" fill="${accent}" stroke="#121212" stroke-width="3"/>
+          <text x="233" y="268" text-anchor="middle" font-family="Antonio, sans-serif" font-weight="700" font-size="26" fill="#121212">2-PC</text>
+          <text x="233" y="294" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="12" fill="#121212">BUNDLE</text>
+        `,
+        bag: `
+          <path d="M150,150 C150,104 250,104 250,150" fill="none" stroke="#121212" stroke-width="6"/>
+          <rect x="108" y="150" width="184" height="200" rx="16" fill="${main}" stroke="#121212" stroke-width="3"/>
+          <rect x="148" y="210" width="104" height="62" rx="8" fill="${accent}" stroke="#121212" stroke-width="2.5"/>
+          <text x="200" y="248" text-anchor="middle" font-family="Antonio, sans-serif" font-weight="700" font-size="22" fill="#121212">thatstyle.</text>
+        `
+      };
+
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+          <rect width="400" height="500" fill="#f7f5ef"/>
+          <circle cx="200" cy="240" r="142" fill="#ffffff" stroke="#e4e0d5" stroke-width="2"/>
+          ${shapes[kind] || shapes.puffer}
+          <text x="200" y="438" text-anchor="middle" font-family="Antonio, sans-serif" font-weight="700" font-size="18" letter-spacing="1.2" fill="#121212">${tag}</text>
+          <text x="200" y="460" text-anchor="middle" font-family="sans-serif" font-weight="600" font-size="11.5" fill="#66635c">thatstyle. • In your Style</text>
+        </svg>
+      `;
+      return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    }
+
+    /* =========================================================================
+       INVENTORY DATA
+       ========================================================================= */
+    const PRODUCTS = [
+      {
+        id: "north-puffer",
+        title: "Matte Charcoal Heavyweight Puffer",
+        category: "Jackets & Puffers",
+        size: "L (Relaxed)",
+        condition: "9/10 Mint",
+        price: 1799,
+        soldOut: false,
+        image: makePieceArt("puffer", "#242424", "#F7C948", "PUFFER • 1 OF 1"),
+        note: "High-loft insulated winter puffer with mustard inner trim and smooth storm zip."
+      },
+      {
+        id: "alpine-shell",
+        title: "Mustard Block Windproof Winter Shell",
+        category: "Jackets & Puffers",
+        size: "M / L",
+        condition: "1 of 1",
+        price: 1499,
+        soldOut: false,
+        image: makePieceArt("shell", "#1e2923", "#F7C948", "WINTER SHELL • 1 OF 1"),
+        note: "Water-resistant technical shell jacket with contrast mustard chest stripe and hood."
+      },
+      {
+        id: "street-bundle",
+        title: "Weekend Streetwear 2-Piece Bundle",
+        category: "Fresh Bundles",
+        size: "L Boxy Fit",
+        condition: "9.5/10 Mint",
+        price: 1299,
+        soldOut: false,
+        image: makePieceArt("bundle", "#1f1f1f", "#F7C948", "FRESH BUNDLE • VALUE"),
+        note: "Curated 2-piece drop pairing an oversized washed hoodie with a tonal everyday tee."
+      },
+      {
+        id: "corduroy-cap",
+        title: "Mustard Peak Streetwear Cap",
+        category: "Accessories",
+        size: "Free Size",
+        condition: "9/10 Mint",
+        price: 449,
+        soldOut: false,
+        image: makePieceArt("cap", "#1e1e1e", "#F7C948", "ACCESSORIES • CAP"),
+        note: "6-panel unstructured cotton cap with bold mustard visor and adjustable back strap."
+      },
+      {
+        id: "crossbody-tote",
+        title: "Canvas Utility Street Tote Bag",
+        category: "Accessories",
+        size: "One Size",
+        condition: "1 of 1",
+        price: 599,
+        soldOut: false,
+        image: makePieceArt("bag", "#ece7da", "#F7C948", "UTILITY TOTE • 1 OF 1"),
+        note: "Heavy-duty off-white canvas carryall with reinforced straps and bold front pocket."
+      },
+      {
+        id: "vintage-down-puffer",
+        title: "90s Retro Boxy Down Puffer",
+        category: "Jackets & Puffers",
+        size: "XL",
+        condition: "1 of 1",
+        price: 1999,
+        soldOut: true,
+        image: makePieceArt("puffer", "#4a3f35", "#F7C948", "CLAIMED • ARCHIVE"),
+        note: "Ultra-puffy vintage winter jacket from last weekend's rack. Claimed by a follower."
+      }
+    ];
+
+    // Populate Hero Visual Grid & IG Mini Feed
+    document.getElementById("heroImg1").src = PRODUCTS[0].image;
+    document.getElementById("heroImg2").src = PRODUCTS[1].image;
+    document.getElementById("heroImg3").src = PRODUCTS[2].image;
+
+    document.getElementById("igMiniFeed").innerHTML = [0, 1, 2, 3]
+      .map(
+        (idx) => `
+        <a href="https://instagram.com/thatstyle._" target="_blank" rel="noopener noreferrer" class="ig-tile">
+          <img src="${PRODUCTS[idx].image}" alt="${PRODUCTS[idx].title}" />
+        </a>`
+      )
+      .join("");
+
+    /* =========================================================================
+       STATE, FILTERING & BAG DRAWER
+       ========================================================================= */
+    let activeCategory = "All";
+    let searchTerm = "";
+    let bag = [];
+
+    const formatINR = (val) => "₹" + Number(val).toLocaleString("en-IN");
+
+    function updateCounts() {
+      ["All", "Jackets & Puffers", "Accessories", "Fresh Bundles"].forEach((cat) => {
+        const el = document.getElementById(`cnt-${cat}`);
+        if (!el) return;
+        el.textContent =
+          cat === "All"
+            ? PRODUCTS.length
+            : PRODUCTS.filter((p) => p.category === cat).length;
+      });
+    }
+
+    function selectCategory(cat) {
+      activeCategory = cat;
+      document.querySelectorAll(".tab-pill").forEach((btn) => {
+        const match = btn.dataset.cat === cat;
+        btn.classList.toggle("active", match);
+        btn.setAttribute("aria-pressed", String(match));
+      });
+      renderProducts();
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById("productGrid");
+      const summary = document.getElementById("dropSummary");
+      const q = searchTerm.trim().toLowerCase();
+
+      const items = PRODUCTS.filter((p) => {
+        const catOk = activeCategory === "All" || p.category === activeCategory;
+        const searchOk =
+          !q ||
+          p.title.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          p.size.toLowerCase().includes(q);
+        return catOk && searchOk;
+      });
+
+      summary.textContent = `Showing ${items.length} ${items.length === 1 ? "piece" : "pieces"}`;
+
+      if (!items.length) {
+        grid.innerHTML = `
+          <div style="grid-column:1/-1; background:var(--bg-offwhite); border:1px solid var(--border); border-radius:var(--radius-lg); padding:32px; text-align:center;">
+            <p style="font-weight:800; margin-bottom:6px;">No matching pieces right now</p>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin-bottom:14px;">Try clearing your search or checking All Drops.</p>
+            <button type="button" class="btn btn-yellow btn-sm" onclick="clearSearchAndReset()">Reset Filters</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = items
+        .map((item) => {
+          const dmMessage = encodeURIComponent(
+            `Hi @thatstyle._! I want to order "${item.title}" (Size: ${item.size}, ${formatINR(item.price)}). Is this 1-of-1 piece available?`
+          );
+          return `
+            <article class="product-card ${item.soldOut ? "is-sold" : ""}">
+              <div class="product-media">
+                <img src="${item.image}" alt="${item.title}" loading="lazy" />
+                <div class="card-badges">
+                  <span class="cat-badge">${item.category}</span>
+                  <span class="cond-badge">${item.condition}</span>
+                </div>
+                ${
+                  item.soldOut
+                    ? `<div class="sold-overlay"><span class="sold-stamp">SOLD OUT</span></div>`
+                    : ""
+                }
+              </div>
+
+              <div class="product-body">
+                <div class="product-meta">
+                  <span>1-of-1 Curated Piece</span>
+                  <span class="size-box">${item.size}</span>
+                </div>
+
+                <h3 class="product-name">${item.title}</h3>
+                <p class="product-note">${item.note}</p>
+
+                <div class="product-price-bar">
+                  <span class="price-tag">${formatINR(item.price)}</span>
+                  <span style="font-size:0.74rem; color:var(--ink-muted); font-weight:600;">
+                    ${item.soldOut ? "Claimed" : "Ready to Ship"}
+                  </span>
+                </div>
+
+                <div class="product-actions">
+                  ${
+                    item.soldOut
+                      ? `<button type="button" class="btn btn-sm" style="grid-column:1/-1; background:var(--bg-stone); color:var(--ink-muted); cursor:not-allowed;" disabled>Sold Out</button>`
+                      : `<button type="button" class="btn btn-yellow btn-sm" onclick="addToBag('${item.id}')">Quick Buy</button>
+                         <a href="https://api.whatsapp.com/send?text=${dmMessage}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">DM to Order</a>`
+                  }
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    function clearSearchAndReset() {
+      searchTerm = "";
+      document.getElementById("searchInput").value = "";
+      selectCategory("All");
+    }
+
+    function addToBag(id) {
+      const item = PRODUCTS.find((p) => p.id === id);
+      if (!item || item.soldOut) return;
+      if (bag.some((b) => b.id === id)) {
+        showToast("This 1-of-1 piece is already in your bag!");
+        openBag();
+        return;
+      }
+      bag.push(item);
+      updateBagUI();
+      showToast("Added to your thrift bag!");
+    }
+
+    function removeFromBag(id) {
+      bag = bag.filter((b) => b.id !== id);
+      updateBagUI();
+    }
+
+    function updateBagUI() {
+      document.getElementById("bagCount").textContent = bag.length;
+      const body = document.getElementById("bagBody");
+      const foot = document.getElementById("bagFoot");
+
+      if (!bag.length) {
+        body.innerHTML = `
+          <div style="text-align:center; padding:42px 12px; color:var(--ink-muted);">
+            <p style="font-weight:700; color:var(--ink-black); margin-bottom:6px;">Your bag is empty</p>
+            <p style="font-size:0.86rem;">Tap "Quick Buy" on any 1-of-1 piece to reserve it here.</p>
+          </div>
+        `;
+        foot.innerHTML = `<button type="button" class="btn btn-black" onclick="closeBag()">Browse New Drops</button>`;
+        return;
+      }
+
+      const total = bag.reduce((sum, item) => sum + item.price, 0);
+      const orderText = encodeURIComponent(
+        `Hi @thatstyle._! I'd like to order from my bag:\n` +
+          bag.map((i) => `• ${i.title} (${i.size}) — ${formatINR(i.price)}`).join("\n") +
+          `\n\nTotal: ${formatINR(total)}`
+      );
+
+      body.innerHTML = bag
+        .map(
+          (item) => `
+          <div class="bag-item">
+            <img src="${item.image}" alt="${item.title}" />
+            <div style="flex:1; min-width:0;">
+              <div style="font-weight:700; font-size:0.88rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${item.title}</div>
+              <div style="font-size:0.76rem; color:var(--ink-muted);">${item.size} • ${formatINR(item.price)}</div>
+            </div>
+            <button type="button" onclick="removeFromBag('${item.id}')" aria-label="Remove item" style="padding:6px; font-weight:800;">✕</button>
+          </div>
+        `
+        )
+        .join("");
+
+      foot.innerHTML = `
+        <div style="display:flex; justify-content:space-between; font-weight:800; font-size:1.05rem;">
+          <span>Total (${bag.length} ${bag.length === 1 ? "piece" : "pieces"})</span>
+          <span>${formatINR(total)}</span>
+        </div>
+        <div style="font-size:0.75rem; color:var(--ink-muted);">
+          Policy: No Refunds 🚫 / Exchange Only • Store Hours: 10 AM – 8 PM
+        </div>
+        <a href="https://api.whatsapp.com/send?text=${orderText}" target="_blank" rel="noopener noreferrer" class="btn btn-yellow">
+          Send Order on WhatsApp →
+        </a>
+        <a href="https://instagram.com/thatstyle._" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+          DM @thatstyle._ on Instagram
+        </a>
+      `;
+    }
+
+    /* =========================================================================
+       DRAWERS, SEARCH & EVENTS
+       ========================================================================= */
+    const bagBackdrop = document.getElementById("bagBackdrop");
+    const searchDrawer = document.getElementById("searchDrawer");
+    const searchInput = document.getElementById("searchInput");
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileNav = document.getElementById("mobileNav");
+
+    function openBag() {
+      bagBackdrop.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeBag() {
+      bagBackdrop.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 2200);
+    }
+
+    document.getElementById("bagOpenBtn").addEventListener("click", openBag);
+    document.getElementById("bagCloseBtn").addEventListener("click", closeBag);
+    bagBackdrop.addEventListener("click", (e) => {
+      if (e.target === bagBackdrop) closeBag();
+    });
+
+    document.getElementById("searchToggleBtn").addEventListener("click", () => {
+      const open = searchDrawer.classList.toggle("open");
+      if (open) searchInput.focus();
+    });
+
+    document.getElementById("searchCloseBtn").addEventListener("click", () => {
+      searchDrawer.classList.remove("open");
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      searchTerm = e.target.value;
+      renderProducts();
+      if (searchTerm.trim().length === 1) {
+        document.getElementById("drops").scrollIntoView({ behavior: "smooth" });
+      }
+    });
+
+    menuToggle.addEventListener("click", () => {
+      const open = mobileNav.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+
+    mobileNav.querySelectorAll("a").forEach((a) => {
+      a.addEventListener("click", () => {
+        mobileNav.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.querySelectorAll(".tab-pill").forEach((btn) => {
+      btn.addEventListener("click", () => selectCategory(btn.dataset.cat));
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && bagBackdrop.classList.contains("open")) closeBag();
+    });
+
+    // Init
+    document.getElementById("year").textContent = new Date().getFullYear();
+    updateCounts();
+    renderProducts();
+    updateBagUI();
+  </script>
+</body>
+</html>
